@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100%;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.encabezado {
+    background-color: rgb(7, 109, 27);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+.pie-pagina{
+    background-color: burlywood;
+    color: white;
+    padding: 0.5rem;
+    text-align: center;
+    margin-top: auto;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(146, 242, 170);
+    padding: 1rem;
+}
+.navegacion ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    font-weight: bold;
+    gap: 5rem;
+}
+/* .navegacion li {
+    background-color: aqua;
+    border-radius: 10px;
+    padding: 10px;
+} */
+.navegacion a {
+    text-decoration: none;
+    color: rgb(72, 68, 68);
+}
+
+.seccion-principal{
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    gap: 1rem;
+    padding: 1rem;
+    flex: 1;
+}
+.seccion-principal > section{
+    background-color: rgb(30, 183, 168);
+    padding: 1rem;
+    border-radius: 15px;
+    flex: 1;
+}
+
+.formularios {
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+.formularios  label {
+    font-weight: bold;
+}
+
+.formularios input {
+    padding: 0.5rem;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+}
+.botones {
+    display: flex;
+    gap:1rem;
+    flex-wrap: wrap;
+}
+
+.botones button {
+    padding: 0.5rem;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(7, 109, 27);
+    color: white;
+    flex: 1;
+    font-weight: bold;
+}
+
+.lista {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetacion demo </title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="contenedor">
+        <header class="encabezado">
+            <h1>Gestion de Usuarios</h1>
+        </header>
+        <nav class="navegacion">
+            <ul>
+                <li> <a href="#">Inicio</a></li>
+                <li> <a href="#">Usuarios</a></li>
+                <li> <a href="#">Configuracion</a></li>
+                <li> <a href="#">Ayuda</a></li>
+            </ul>
+        </nav>
+        <main class="seccion-principal">
+            <section>
+                <h2>Registro de Usuarios</h2>
+                <form id="formularioUsuario" class="formularios">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" required>
+                    <label for="email">Correo:</label>
+                    <input type="email" id="email" required>
+                    <label for="edad">Edad:</label>
+                    <input type="number" id="edad" required>
+                    <label for="pais">Pais:</label>
+                    <select id="pais">
+                        <option>--Seleccionar un pais--</option>
+                    </select>
+                    <div class="botones">
+                        <button type="submit">Guardar</button>
+                        <button type="button" id="verdatos">Ver Datos</button>
+                    </div>
+                </form>
+            </section>
+            <section>
+                <div class="lista" id="lista">
+                    Nombre: ssss<br>
+                    Correo: a@a.com<br>
+                    Edad: 12<br>
+                    Pais: Ecuador
+                    <button type="button"> Eliminar</button>
+                </div>
+            </section>
+        </main>
+        <footer class="pie-pagina">
+            <p>Tecnologias Internet 2025</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
